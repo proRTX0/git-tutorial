@@ -1,1 +1,1 @@
-console.log('This is version1 of the git.js file');
+console.log('This is the content of the git.js file');
